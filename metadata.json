@@ -1,0 +1,6 @@
+{
+  "name": "CricScorer PRISM Live",
+  "description": "International TV Broadcast Cricket Scorer, Full Innings Scorecard, Tournament Manager, and Transparent PRISM Live Studio Streaming Overlay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
